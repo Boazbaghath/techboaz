@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S. Boaz Baghath | EEE Student, Embedded Systems and EV Innovator</title>
+<meta name="description" content="Portfolio of S. Boaz Baghath, first-year Electrical and Electronics Engineering student at KPR Institute of Engineering and Technology. Embedded systems, EV conversion, IoT and web development projects.">
+<meta property="og:title" content="S. Boaz Baghath | Engineering Portfolio">
+<meta property="og:description" content="Turning Ideas into Innovation Through Engineering and Technology.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#05070d;--navy:#0a1224;--navy2:#101c38;--blue:#2f7bff;--cyan:#22d3ee;--text:#f4f7ff;--mute:#9aa8c7;--line:rgba(120,160,255,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.1}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+section{padding:6rem 0;position:relative}
+.alt{background:linear-gradient(180deg,var(--bg),var(--navy) 50%,var(--bg))}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.8rem}
+.lead{color:var(--mute);max-width:62ch;margin-bottom:2.5rem}
+.grad{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:100}
+nav{position:fixed;top:0;width:100%;z-index:90;background:rgba(5,7,13,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font:700 1.15rem 'Space Grotesk';letter-spacing:.02em}
+.logo b{color:var(--cyan)}
+.links{display:flex;gap:1.4rem;list-style:none}
+.links a{font-size:.9rem;color:var(--mute);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.links a:hover,.links a.on{color:var(--text);border-color:var(--cyan)}
+#burger{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:.4rem .7rem;border-radius:8px;font-size:1.1rem;cursor:pointer}
+.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:10px;font-weight:500;border:1px solid var(--blue);transition:.25s;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn.p{background:linear-gradient(90deg,var(--blue),#1d9bf0);box-shadow:0 0 24px rgba(47,123,255,.45)}
+.btn.p:hover{box-shadow:0 0 38px rgba(34,211,238,.6);transform:translateY(-2px)}
+.btn.g{color:var(--cyan);border-color:var(--line)}
+.btn.g:hover{border-color:var(--cyan);background:rgba(34,211,238,.08)}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding-top:5rem}
+#cv{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+#home .wrap{position:relative;z-index:2}
+.hi{color:var(--cyan);margin-bottom:1rem}
+#home h1{font-size:clamp(3rem,10vw,7.5rem);letter-spacing:-.03em;margin-bottom:1.2rem}
+.type{font:500 clamp(1rem,2.2vw,1.35rem) 'Space Grotesk';color:var(--mute);min-height:2.2em;max-width:30ch}
+.type::after{content:"";display:inline-block;width:2px;height:1.1em;background:var(--cyan);margin-left:4px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tag{margin:1rem 0 2rem;max-width:46ch;color:var(--text)}
+.cta{display:flex;gap:1rem;flex-wrap:wrap}
+/* cards */
+.card{background:linear-gradient(160deg,rgba(16,28,56,.8),rgba(10,18,36,.6));border:1px solid var(--line);border-radius:16px;padding:1.6rem}
+.grid2{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:center}
+.about p{color:var(--mute);margin-bottom:1rem}
+.photo{aspect-ratio:1;border-radius:20px;border:1px solid var(--line);background:radial-gradient(circle at 30% 20%,rgba(34,211,238,.2),transparent 60%),var(--navy2);display:grid;place-items:center;text-align:center;color:var(--mute);padding:1rem;box-shadow:0 0 60px rgba(47,123,255,.15)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+.photo b{display:block;font:700 4rem 'Space Grotesk';color:var(--cyan)}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.sk h3{font-size:1.15rem;margin-bottom:1rem;color:var(--cyan)}
+.chip{display:flex;justify-content:space-between;gap:.6rem;align-items:center;padding:.6rem .8rem;margin-bottom:.5rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;transition:.2s}
+.chip:hover{border-color:var(--cyan);transform:translateX(4px)}
+.lvl{font-size:.75rem;color:var(--bg);background:var(--cyan);border-radius:20px;padding:.1rem .6rem;white-space:nowrap}
+.lvl.b{background:var(--blue);color:#fff}
+/* projects */
+.pj{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.pc{padding:0;overflow:hidden;cursor:pointer;transition:.3s;display:flex;flex-direction:column;text-align:left;color:inherit;font:inherit;width:100%}
+.pc:hover{transform:translateY(-6px);border-color:var(--cyan);box-shadow:0 12px 50px rgba(34,211,238,.18)}
+.th{aspect-ratio:16/9;background:radial-gradient(circle at 70% 30%,rgba(47,123,255,.35),transparent 60%),var(--navy);display:grid;place-items:center;border-bottom:1px solid var(--line);position:relative}
+.th svg{width:70%;height:80%}
+.th img{width:100%;height:100%;object-fit:cover}
+.bd{position:absolute;top:.8rem;left:.8rem;font-size:.78rem;padding:.2rem .7rem;border-radius:20px;background:rgba(5,7,13,.8);border:1px solid var(--cyan);color:var(--cyan)}
+.bd.dev{border-color:#ffb020;color:#ffb020}
+.bd.dev::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#ffb020;margin-right:.45rem;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.pb{padding:1.4rem}
+.pb h3{font-size:1.3rem;margin-bottom:.5rem}
+.pb p{color:var(--mute);font-size:.94rem;margin-bottom:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tags span{font-size:.76rem;padding:.15rem .6rem;border-radius:6px;background:rgba(47,123,255,.14);color:#9ec1ff}
+dialog{margin:auto;max-width:640px;width:92%;background:var(--navy);color:var(--text);border:1px solid var(--cyan);border-radius:18px;padding:2rem;box-shadow:0 0 80px rgba(34,211,238,.25)}
+dialog::backdrop{background:rgba(0,0,0,.75);backdrop-filter:blur(4px)}
+dialog h3{font-size:1.6rem;margin-bottom:.8rem}
+dialog p{color:var(--mute);margin-bottom:1rem}
+dialog h4{margin:.8rem 0 .4rem;color:var(--cyan);font-family:'Space Grotesk'}
+/* innovation */
+#innovation{text-align:center}
+#innovation .lead{margin-inline:auto}
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0 3.5rem;text-align:left}
+.ideas div{padding:1.2rem;border-left:2px solid var(--cyan);background:rgba(16,28,56,.5);border-radius:0 12px 12px 0;color:var(--mute);font-size:.95rem}
+.quote{font:700 clamp(1.6rem,4.5vw,3.2rem)/1.2 'Space Grotesk';max-width:20ch;margin:auto}
+.quote .w{display:inline-block;opacity:0;transform:translateY(18px);filter:blur(6px);transition:.6s}
+.quote.in .w{opacity:1;transform:none;filter:none}
+/* timeline */
+.tl{position:relative;max-width:720px;margin:auto;padding-left:2.2rem}
+.tl::before{content:"";position:absolute;left:7px;top:0;bottom:0;width:2px;background:linear-gradient(var(--blue),var(--cyan),transparent)}
+.ti{position:relative;margin-bottom:1.4rem;padding:1rem 1.3rem}
+.ti::before{content:"";position:absolute;left:-2.2rem;top:1.35rem;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--cyan);box-shadow:0 0 14px var(--cyan)}
+.ti.now::before{animation:pulse 1.4s infinite}
+.ti small{color:var(--cyan)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+/* goals */
+.goals{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.goals .card{padding:1.3rem;transition:.25s}
+.goals .card:hover{border-color:var(--cyan)}
+.goals span{color:var(--cyan);font:700 1.4rem 'Space Grotesk';display:block;margin-bottom:.3rem}
+/* contact */
+form{display:grid;gap:1rem}
+label{font-size:.88rem;color:var(--mute)}
+input,textarea{width:100%;margin-top:.3rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:.8rem 1rem;font:inherit}
+input:focus,textarea:focus{border-color:var(--cyan);outline:none;box-shadow:0 0 0 3px rgba(34,211,238,.15)}
+#msg{min-height:1.5em;font-size:.92rem}
+.ci a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);color:var(--mute)}
+.ci a:hover{color:var(--cyan)}
+footer{padding:2rem 0;text-align:center;color:var(--mute);font-size:.88rem;border-top:1px solid var(--line)}
+#top{position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:1px solid var(--cyan);background:var(--navy);color:var(--cyan);cursor:pointer;opacity:0;pointer-events:none;transition:.3s;font-size:1.1rem}
+#top.show{opacity:1;pointer-events:auto}
+@media(max-width:860px){
+ #burger{display:block}
+ .links{position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:.3s}
+ .links.open{max-height:480px}
+ .links a{display:block;padding:.9rem 1.25rem;border:0}
+ .grid2,.sk,.pj,.ideas,.goals{grid-template-columns:1fr}
+ section{padding:4.5rem 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal,.quote .w{opacity:1;transform:none;filter:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav><div class="wrap">
+ <a href="#home" class="logo">BOAZ<b>.</b>EEE</a>
+ <button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+ <ul class="links" id="links">
+  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li>
+  <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#innovation">Innovation</a></li>
+  <li><a href="#journey">Journey</a></li><li><a href="#goals">Goals</a></li><li><a href="#contact">Contact</a></li>
+ </ul>
+</div></nav>
+
+<section id="home">
+ <canvas id="cv"></canvas>
+ <div class="wrap">
+  <p class="hi">Hello, I'm</p>
+  <h1>S. Boaz<br><span class="grad">Baghath</span></h1>
+  <div class="type" id="type" aria-label="EEE Student | Embedded Systems Enthusiast | EV Innovator | Aspiring Software Developer"></div>
+  <p class="tag">Turning Ideas into Innovation Through Engineering and Technology.</p>
+  <div class="cta"><a class="btn p" href="#projects">Explore My Projects</a><a class="btn g" href="#contact">Contact Me</a></div>
+ </div>
+</section>
+
+<section id="about" class="alt"><div class="wrap grid2">
+ <div class="about reveal">
+  <h2>About <span class="grad">Me</span></h2>
+  <p>I am S. Boaz Baghath, a first-year Electrical and Electronics Engineering student at KPR Institute of Engineering and Technology. I am passionate about electrical engineering, embedded systems, electric vehicle technology and software development.</p>
+  <p>I believe engineering is not just about learning concepts but about applying knowledge to solve real-world problems. I enjoy designing and experimenting with hardware components, microcontrollers, sensors, electrical systems and programming.</p>
+  <p>I am currently learning embedded systems, Python and C. My ambition is to become an innovative engineer who combines hardware and software to build smart, efficient and sustainable solutions.</p>
+ </div>
+ <div class="photo reveal" id="photo"><div><b>SB</b>Add your photo:<br>set <code>photo</code> in the CONFIG</div></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+ <h2 class="reveal">Education</h2>
+ <div class="card reveal" style="max-width:640px">
+  <h3>B.E. Electrical and Electronics Engineering</h3>
+  <p style="color:var(--cyan);margin:.3rem 0">KPR Institute of Engineering and Technology</p>
+  <p style="color:var(--mute)">First-year student, Tamil Nadu, India</p>
+ </div>
+</div></section>
+
+<section id="skills" class="alt"><div class="wrap">
+ <h2 class="reveal">Technical <span class="grad">Skills</span></h2>
+ <p class="lead reveal">Honest levels: I am early in my journey and growing every week.</p>
+ <div class="sk" id="skgrid"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+ <h2 class="reveal">Engineering <span class="grad">Projects</span></h2>
+ <p class="lead reveal">Hands-on builds across electric mobility, high-voltage experiments and IoT. Click a card for details.</p>
+ <div class="pj" id="pjgrid"></div>
+</div></section>
+<dialog id="dlg"><div id="dbody"></div><br><button class="btn g" id="dclose">Close</button></dialog>
+
+<section id="innovation" class="alt"><div class="wrap">
+ <h2 class="reveal">INNOVATION STARTS WITH AN IDEA</h2>
+ <p class="lead reveal">I am driven by the moment an idea turns into something that works on a bench.</p>
+ <div class="ideas">
+  <div class="reveal">Creating new engineering projects</div><div class="reveal">Experimenting with hardware and software</div>
+  <div class="reveal">Finding solutions to real-world problems</div><div class="reveal">Learning new technologies</div>
+  <div class="reveal">Combining electrical engineering with programming</div><div class="reveal">Developing smart and sustainable products</div>
+ </div>
+ <p class="quote" id="quote">I don't just want to learn technology. I want to build technology.</p>
+</div></section>
+
+<section id="journey"><div class="wrap">
+ <h2 class="reveal" style="text-align:center">Learning <span class="grad">Journey</span></h2>
+ <p class="lead reveal" style="margin-inline:auto;text-align:center">Always learning, always improving.</p>
+ <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="goals" class="alt"><div class="wrap">
+ <h2 class="reveal">WHAT'S NEXT?</h2>
+ <p class="lead reveal">Where I am heading.</p>
+ <div class="goals" id="gl"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2 class="reveal">Contact <span class="grad">Me</span></h2>
+ <p class="lead reveal">Have an innovative idea or an exciting engineering opportunity? Let's connect, collaborate and build something meaningful.</p>
+ <div class="grid2">
+  <form id="form" class="reveal" novalidate>
+   <label>Name<input name="name" required autocomplete="name"></label>
+   <label>Email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Message<textarea name="message" rows="5" required></textarea></label>
+   <button class="btn p" type="submit">Send message</button>
+   <p id="msg" role="status"></p>
+  </form>
+  <div class="ci reveal" id="ci"></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">© <span id="yr"></span> S. Boaz Baghath · Tamil Nadu, India</div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+/* ============ EDIT THIS CONFIG ============ */
+const CONFIG={
+ photo:"",                                   // e.g. "assets/me.jpg"
+ email:"your-email@example.com",            // TODO: add your email
+ linkedin:"",                               // TODO: https://linkedin.com/in/your-id
+ github:"",                                 // TODO: https://github.com/your-id
+ formKey:"YOUR_WEB3FORMS_ACCESS_KEY"        // free key from web3forms.com
+};
+const PROJECTS=[
+ {title:"Normal Bicycle to Electric Bicycle Conversion",status:"Project",art:"bike",img:"",
+  desc:"Converting a conventional bicycle into an electric bicycle by integrating an electric drive system.",
+  obj:"Explore affordable electric mobility and understand how electrical and mechanical systems work together.",
+  tags:["Electric Mobility","EV Conversion","Electrical System Integration","Sustainable Transportation"]},
+ {title:"Tesla Coil",status:"Project",art:"coil",img:"",
+  desc:"An experimental electrical engineering project exploring high-voltage phenomena and electromagnetic principles.",
+  obj:"Learn high-voltage behaviour and electromagnetic induction through practical experimentation.",
+  tags:["High-Voltage Engineering","Electromagnetic Induction","Electrical Experimentation","Practical Learning"]},
+ {title:"AgroNova: Smart Grain Storage Monitoring System",status:"Project",art:"board",img:"",
+  desc:"An IoT-based monitoring system for grain storage conditions. It tracks temperature, humidity and soil moisture level.",
+  obj:"Identify unsuitable storage conditions and support better storage management.",
+  tags:["ESP32","Embedded Systems","Sensor Interfacing","IoT Monitoring","Smart Agriculture"]},
+ {title:"Electric Bike Conversion",status:"Currently in Development",art:"moto",img:"",
+  desc:"Converting a conventional motorcycle into an electric bike.",
+  obj:"Explore EV technology by developing an electric drive solution for a conventional motorcycle.",
+  tags:["EV Technology","Electric Motors","Battery Systems","Motor Control","Sustainable Transportation"]}
+];
+const SKILLS=[
+ ["Programming",[["C Programming","Learning"],["Python Programming","Learning"]]],
+ ["Engineering",[["Embedded Systems","Learning"],["Electrical and Electronics Eng.","Studying"],["Electric Vehicle Technology","Exploring"],["Hardware Interfacing","Beginner"],["Sensors and Microcontrollers","Beginner"],["IoT and Smart Monitoring","Exploring"]]],
+ ["Software",[["Website Development","Learning"],["Frontend Development","Beginner"],["Software Coding","Learning"],["Problem Solving","Practising"]]]
+];
+const JOURNEY=["Electrical and Electronics Engineering fundamentals","Learning C programming","Learning Python programming","Exploring embedded systems","Developing EV conversion projects","Exploring IoT and sensor-based monitoring","Learning website development"];
+const GOALS=["Become skilled in embedded systems development","Develop advanced electric vehicle projects","Improve programming and software development skills","Build innovative hardware and software solutions","Explore automation and IoT technologies","Develop professional websites and applications","Work on real-world engineering challenges"];
+/* ============================================ */
+
+const $=s=>document.querySelector(s);
+const S='stroke="#22d3ee" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"';
+const ART={
+ bike:`<svg viewBox="0 0 200 110"><circle cx="45" cy="75" r="26" ${S}/><circle cx="155" cy="75" r="26" ${S}/><path d="M45 75l35-40h50l25 40M80 35l30 40h-65M130 35l-6-12h14" ${S}/><rect x="92" y="62" width="22" height="12" rx="3" stroke="#2f7bff" stroke-width="3" fill="rgba(47,123,255,.3)"/></svg>`,
+ coil:`<svg viewBox="0 0 200 110"><rect x="55" y="95" width="90" height="8" rx="2" ${S}/><path d="M85 95V50M115 95V50" ${S}/><path d="M85 60h30M85 68h30M85 76h30M85 84h30" stroke="#2f7bff" stroke-width="3"/><ellipse cx="100" cy="35" rx="26" ry="12" ${S}/><path d="M126 35l22-10-12 4 14-14M74 35L52 25l12 4-14-14" stroke="#9ec1ff" stroke-width="2" fill="none"/></svg>`,
+ board:`<svg viewBox="0 0 200 110"><rect x="55" y="15" width="90" height="80" rx="8" ${S}/><rect x="80" y="35" width="40" height="40" rx="4" stroke="#2f7bff" stroke-width="3" fill="rgba(47,123,255,.3)"/><path d="M55 30h-14M55 50h-14M55 70h-14M145 30h14M145 50h14M145 70h14M90 15V5M110 15V5M90 95v10M110 95v10" ${S}/><circle cx="130" cy="28" r="3" fill="#22d3ee"/></svg>`,
+ moto:`<svg viewBox="0 0 200 110"><circle cx="40" cy="75" r="24" ${S}/><circle cx="160" cy="75" r="24" ${S}/><path d="M40 75l30-28h40l25 28M70 47l-10-14h-12M110 47l22-14h18M85 62h35v14H85z" ${S}/><path d="M92 66l6 4-6 4" stroke="#2f7bff" stroke-width="3" fill="none"/></svg>`
+};
+const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+
+/* render content */
+$('#skgrid').innerHTML=SKILLS.map(([t,items])=>`<div class="card reveal"><h3>${t}</h3>${items.map(([n,l])=>`<div class="chip"><span>${n}</span><span class="lvl ${l==='Beginner'?'b':''}">${l}</span></div>`).join('')}</div>`).join('');
+$('#pjgrid').innerHTML=PROJECTS.map((p,i)=>`<button class="card pc reveal" data-i="${i}" aria-label="Open ${esc(p.title)}"><div class="th">${p.img?`<img src="${p.img}" alt="${esc(p.title)}">`:ART[p.art]}<span class="bd ${p.status.includes('Dev')?'dev':''}">${p.status}</span></div><div class="pb"><h3>${p.title}</h3><p>${p.desc}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></button>`).join('');
+$('#tl').innerHTML=JOURNEY.map((j,i)=>`<div class="card ti reveal ${i===JOURNEY.length-1?'now':''}"><small>Step ${i+1}</small><div>${j}</div></div>`).join('');
+$('#gl').innerHTML=GOALS.map((g,i)=>`<div class="card reveal"><span>→</span>${g}</div>`).join('');
+const links=[["Email","mailto:"+CONFIG.email,CONFIG.email],["LinkedIn",CONFIG.linkedin,CONFIG.linkedin||"Add your LinkedIn link"],["GitHub",CONFIG.github,CONFIG.github||"Add your GitHub link"]];
+$('#ci').innerHTML=links.map(([n,h,t])=>`<a ${h?`href="${h}" target="_blank" rel="noopener"`:'href="#contact"'}><strong style="color:var(--text)">${n}</strong><br>${t}</a>`).join('')+`<a href="#contact"><strong style="color:var(--text)">Location</strong><br>Tamil Nadu, India</a>`;
+if(CONFIG.photo)$('#photo').innerHTML=`<img src="${CONFIG.photo}" alt="S. Boaz Baghath">`;
+$('#yr').textContent=new Date().getFullYear();
+
+/* project modal */
+const dlg=$('#dlg');
+$('#pjgrid').addEventListener('click',e=>{const c=e.target.closest('.pc');if(!c)return;const p=PROJECTS[c.dataset.i];
+ $('#dbody').innerHTML=`<h3>${p.title}</h3><span class="bd ${p.status.includes('Dev')?'dev':''}" style="position:static;display:inline-block;margin-bottom:1rem">${p.status}</span><p>${p.desc}</p><h4>Objective</h4><p>${p.obj}</p><h4>Highlights</h4><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>`;dlg.showModal()});
+$('#dclose').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* nav */
+const lk=$('#links'),bg=$('#burger');
+bg.onclick=()=>{const o=lk.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+lk.addEventListener('click',e=>{if(e.target.tagName==='A'){lk.classList.remove('open');bg.setAttribute('aria-expanded',false)}});
+
+/* scroll effects */
+const secs=[...document.querySelectorAll('section')],navA=[...lk.querySelectorAll('a')];
+addEventListener('scroll',()=>{
+ const h=document.documentElement;$('#bar').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%';
+ $('#top').classList.toggle('show',scrollY>600);
+ let cur=secs[0].id;secs.forEach(s=>{if(scrollY>=s.offsetTop-140)cur=s.id});
+ navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+},{passive:true});
+$('#top').onclick=()=>scrollTo({top:0});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+const q=$('#quote');q.innerHTML=q.textContent.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*90}ms">${w}</span>`).join(' ');
+io.observe(q);
+
+/* typing headline */
+const phrases=["EEE Student","Embedded Systems Enthusiast","EV Innovator","Aspiring Software Developer"];
+let pi=0,ci=0,del=false;const ty=$('#type');
+(function tick(){const w=phrases[pi];ty.textContent=w.slice(0,ci);
+ if(!del&&ci===w.length){del=true;return setTimeout(tick,1500)}
+ if(del&&ci===0){del=false;pi=(pi+1)%phrases.length}
+ ci+=del?-1:1;setTimeout(tick,del?35:70)})();
+
+/* circuit canvas */
+(function(){const c=$('#cv'),x=c.getContext('2d');let W,H,tr=[],pu=[];const G=48;
+ function build(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;tr=[];pu=[];
+  for(let i=0;i<Math.floor(W/G*H/G/9);i++){let px=Math.floor(Math.random()*W/G)*G,py=Math.floor(Math.random()*H/G)*G;const pts=[[px,py]];
+   for(let s=0;s<3+Math.random()*4;s++){const h=s%2===0;const d=(Math.random()<.5?-1:1)*G*(1+Math.floor(Math.random()*3));h?px+=d:py+=d;pts.push([px,py])}
+   tr.push(pts);if(i%3===0)pu.push({t:pts,s:0,p:Math.random()})}}
+ function draw(){x.clearRect(0,0,W,H);x.lineWidth=1.2;
+  tr.forEach(p=>{x.strokeStyle='rgba(47,123,255,.28)';x.beginPath();p.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b));x.stroke();
+   const e=p[p.length-1];x.fillStyle='rgba(34,211,238,.6)';x.beginPath();x.arc(e[0],e[1],3,0,7);x.fill()});
+  pu.forEach(u=>{u.p+=.006;if(u.p>=1){u.p=0;u.s=(u.s+1)%(u.t.length-1)}const a=u.t[u.s],b=u.t[u.s+1];
+   const px=a[0]+(b[0]-a[0])*u.p,py=a[1]+(b[1]-a[1])*u.p;x.shadowBlur=14;x.shadowColor='#22d3ee';x.fillStyle='#22d3ee';x.beginPath();x.arc(px,py,3,0,7);x.fill();x.shadowBlur=0});
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(draw)}
+ build();draw();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,200)})})();
+
+/* contact form (Web3Forms) */
+$('#form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=$('#msg');
+ if(!f.checkValidity()){m.style.color='#ff8a8a';m.textContent='Please fill in your name, a valid email and a message.';return}
+ if(CONFIG.formKey.startsWith('YOUR_')){m.style.color='#ffb020';m.textContent='Form not connected yet: add your Web3Forms access key in CONFIG.';return}
+ m.style.color='var(--mute)';m.textContent='Sending...';
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CONFIG.formKey,subject:'Portfolio message',name:f.name.value,email:f.email.value,message:f.message.value})});
+  const d=await r.json();if(d.success){m.style.color='var(--cyan)';m.textContent='Message sent. Thank you, I will reply soon.';f.reset()}else throw 0}
+ catch{m.style.color='#ff8a8a';m.textContent='Could not send. Please email me directly instead.'}});
+</script>
+</body>
+</html>
